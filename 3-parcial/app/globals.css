@@ -1,0 +1,55 @@
+.container {
+  background-color: #000; /* Fondo negro */
+  color: #fff; /* Texto blanco */
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  background-color: #111; /* Fondo oscuro para las tarjetas */
+  padding: 1rem;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+
+.card:hover {
+  background-color: #222;
+}
+
+.img {
+  border-radius: 8px;
+  margin-right: 1rem;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.arrow {
+  margin-left: auto;
+  font-size: 1.5rem;
+  color: #fff;
+}
